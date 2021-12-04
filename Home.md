@@ -1,7 +1,7 @@
 # Seja bem-vindo a Wiki do Psiquito!
-Nesta wiki iremos detalhar quais tecnologias de inteligência artificial utilizadas nos serviços de nosso assistente virtual.
+Nesta wiki iremos detalhar as tecnologias de inteligência artificial utilizadas nos serviços de nosso assistente virtual, o Psiquito. Este assistente virtual busca auxiliar pacientes e psicólogos com a Terapia Cognitivo Comportamental no contexto do isolamento social causado pela pandemia do novo coronavírus.
 
-## Recomendador de mudança de hábitos - _FPGrowth_
+## Recomendador de Mudança de Hábitos - _FPGrowth_
 
 O _Frequent Pattern Growth_ é um algoritmo de aprendizado de máquina que depende de um algoritmo previamente que será responsável por obter os aspectos mais relevantes para a nossa análise, algoritmo esse que é chamado de Apriori.
 
