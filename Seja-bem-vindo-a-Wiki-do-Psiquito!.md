@@ -1,4 +1,3 @@
-# Seja bem-vindo a Wiki do Psiquito!
 Nesta wiki iremos detalhar as tecnologias de inteligência artificial utilizadas nos serviços de nosso assistente virtual, o Psiquito. Este assistente virtual busca auxiliar pacientes e psicólogos com a Terapia Cognitivo Comportamental no contexto do isolamento social causado pela pandemia do novo coronavírus.
 
 ## Recomendador de Mudança de Hábitos - _FPGrowth_
